@@ -1,0 +1,97 @@
+Foreign Language Teaching (FLT)
+Second Language Acquisition(SLA)
+Computer Assisted Foreign Language Learning(CAFLL)
+
+Problema da pesquisa: 
+	The purpose of this paper is to explore and analyze the trend of FLT from CALL to MALL based on Internet and 5G
+Objetivo geral:
+Objetivo Específico:
+	 * teachers’ and students’ feedback will be summarized based on an interview. 
+	 * Unipus smart teaching cloud platform is introduced to illustrate the implementation of MALL into FLT
+
+
+
+1. Traditional classroom to CALL and MALL
+
+In the big data era, foreign language education has changed from teachercentered Grammar Translation inside the classroom to studentcentered 
+Computer-assisted language teaching(CALL) and Mobile-assisted language teaching(MALL), under which circumstance learning could occur without the
+constraints of time and space.
+
+A number of researchers stated that the role of computers is supposed to act as a normalized tool in teaching,
+the same as that of textbooks. [3] [4] [5] [6] [7]
+
+
+1. Call
+
+Computer-assisted language learning (CALL) refers to the
+investigation and research of the role of computers in language
+teaching, which is a main research area in the field of applied
+linguistics. M. Levy, Computer-assisted language learning: context and contextualization. Oxford: Oxford University Press, 1997.
+
+	1.1 Cognitivism over Behaviorism
+	
+	The CAFLL stage emphasizes the shift from Computer
+	Assisted Instruction(CAI) to Computer Assisted Learning(CAL)
+	standing for the transformation from behaviorism to
+	cognitivism. 
+	
+	** Minha explicação ** 
+	Old approach (CAI – behaviorism)
+	Imagine a 1990s CD-ROM English learning program.
+	The computer shows you a word in English (“dog”), and you must pick the correct translation (“cachorro”).
+	If you’re right → it says “Correct!”
+	If you’re wrong → it says “Try again.”
+	Learning is drill-and-practice, focused on repetition and memorization.
+	This is Computer-Assisted Instruction (CAI), based on behaviorism — the idea that learning happens through stimulus → response → reinforcement.
+	Now think of Duolingo or Babbel. 
+	Instead of just drilling words, the app adapts to your progress.
+	It lets you practice in ways that mimic real communication (listening, speaking, writing, reading).
+	** END - minha explicação ** 
+	
+2. China Reform and Openup
+
+The reform and 
+opening up promoted the vigorous development of technology
+enhanced Foreign Language Education in China. [8]  
+J.H. Hu,and J.S.Hu “Theoretical and paradigm of foreign language
+education informatization in the past 70 years”, in Technology Enhanced
+Foreign Language Education, (1)2020, pp. 17-23+3
+
+3. Blended Learning
+
+Blended learning represents the new norm of integrating
+information technology into FLT [11]. According to College
+English Teaching Guidelines (2020), the new role of college
+English teachers is a facilitator in promoting the deep
+integration of modern IT into the process of teaching and
+learning, innovating and implementing the online and offline
+Blended Foreign Language Teaching. Hu [11] pointed out that
+Blended Foreign Language Teaching is highly correlated with
+CALL, but it is an isolate term, which is mainly due to the fact
+that the concept of CALL is substantially concerned with its
+“tool” attribute
+
+J.H. Hu, “Theoretical conceptualization and research paradigm of
+blended foreign lanuage teaching”, in Foreign Language World, (4)2021,
+pp. 2-10.
+
+4. Flipped Classrooms
+
+In contrast with traditional learning in the classroom, students in
+flipped classrooms watched and learned the course-related
+videos before class, based on which they learned the content of
+the video, and then take some notes. When they attended the
+lecture offline, teachers provide feedback on their online
+learning, and then illustrate the main and difficult points in the
+course. One benefit of flipped classroom is that it provides
+learners with more online learning time, which cultivates their
+autonomous learning capability, the other is that it saves the
+offline learning time, since teachers can divide the teaching
+content into online learning tasks and classroom learning
+activities. Through designing the online learning and classroom
+learning appropriately, the teaching effect is much enhanced.
+[11]
+
+J.H. Hu, “Theoretical conceptualization and research paradigm of
+blended foreign lanuage teaching”, in Foreign Language World, (4)2021,
+pp. 2-10.

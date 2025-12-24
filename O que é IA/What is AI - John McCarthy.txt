@@ -1,0 +1,64 @@
+1. Do IA intelligence comes from our intelligence?
+	We can learn something about how to make machines solve problems by observing
+	other people or just by observing our own methods. On the other hand, most
+	work in AI involves studying the problems the world presents to intelligence
+	rather than studying people or animals. AI researchers are free to use methods that are not observed in people or that involve much more computing
+	than people can do
+	
+2. IQ tests for computers?
+	IQ correlates well with various measures of success or failure in life, but making
+	computers that can score high on IQ tests would be weakly correlated with
+	their usefulness. For example, the ability of a child to repeat back a long
+	sequence of digits correlates well with other intellectual abilities, perhaps
+	because it measures how much information the child can compute with at
+	once. However, “digit span” is trivial for even extremely limited computers
+
+3. IA studyings
+	Computer programs have plenty of speed and memory but their abilities
+	correspond to the intellectual mechanisms that program designers understand
+	well enough to put in programs. Some abilities that children normally don’t
+	develop till they are teenagers may be in, and some abilities possessed by
+	two year olds are still out. The matter is further complicated by the fact
+	that the cognitive sciences still have not succeeded in determining exactly
+	what the human abilities are. Very likely the organization of the intellectual
+	mechanisms for AI can usefully be different from that in people.
+
+4. Turing Imitation Game
+	It’s like chatting online with someone without knowing if it’s a human or a computer. 
+	If you can’t tell the difference, the computer is considered intelligent under Turing’s test.
+	
+	McCarthy suggests that The Turing test is a one-sided test. A machine that passes the test should
+	certainly be considered intelligent, but a machine could still be considered
+	intelligent without knowing enough about humans to imitate a human.
+
+5. How far is human intelligence in computers?
+
+	A few people think that human-level intelligence can be achieved by
+	writing large numbers of programs of the kind people are now writing and
+	assembling vast knowledge bases of facts in the languages now used for expressing knowledge.
+	However, most AI researchers believe that new fundamental ideas are
+	required, and therefore it cannot be predicted when human-level intelligence
+	will be achieved.
+	
+	5. 1 Human intelligence is general
+		People can solve completely new problems with little prior knowledge.
+		Current AI excels only in areas where patterns exist in data it has seen.
+
+6. Chess
+	* chess is the drosophila of artificial intelligence
+	Unfortunately, the competitive and commercial aspects of making computers play chess 
+	have taken precedence over using chess as a scientific domain. It is as if the geneticists after 
+	1910 had organized fruit fly races and concentrated their efforts on breeding fruit flies 
+	that could win these races.
+	
+7. The core challange of general IA
+
+	Many Problems Lack Identified Subdomains: A significant number of real-world AI problems—especially 
+	those that require general intelligence, creativity, or common sense—cannot be easily broken down into neat, 
+	predefined subdomains with existing, effective algorithms.
+
+	The "Messy" Middle: When a problem solver is tackling a complex task (like strategic planning, 
+	writing a creative story, or diagnosing an unusual illness), the process isn't a simple sequence 
+	of applying specialized, known algorithms. It requires a more general, flexible, and often intuitive 
+	approach—
+	the kind of thing humans excel at.

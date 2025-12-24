@@ -1,0 +1,68 @@
+1. Problema da pesquisa
+Despite significant progress made by governments and international organizations
+in promoting the empowerment of artificial intelligence in the field of education, there
+is still a considerable lack of comprehensive visualization of the current status, hotspots,
+and development trends in this field.
+
+2) Objetivo geral e específico
+
+Gain a deeper understanding of the current status and hotspots of AI enabled education research, and predict its development trends, 
+providing valuable references for the further application of AI in the education field.
+
+3) Os conceitos tratados na fundamentação teórica.	
+
+
+1. Introduction
+	1.1. Quantitative Analysis of research
+	
+		In order to comprehensively and objectively analyze the research status, hotspots, and trends of artificial 
+		intelligence empowering education, this paper uses citespace visualization tool to conduct quantitative analysis 
+		on 395 literature on artificial intelligence empowering education in the Web of Science
+		core collection, and comprehensively applies analysis methods such as co-occurrence analysis and cluster analysis. 
+		
+	1.1 Importance of IA
+		The education sector has also ushered in the deep
+		penetration and innovation of AI technology. As early as the end of 2016, the State
+		Council of China issued the "Thirteenth Five Year Plan for the Development of National Education",
+		which proposed to focus on breakthroughs in artificial intelligence
+		technology, laying a policy foundation for the application of artificial intelligence in
+		the field of education [1].
+				[REF] The State Council The 13th Five Year Plan for the Development of National Education [R].
+					Beijing: State Council, 2017
+	
+	1.1 Modernization of education as a trends
+		Hu Xiaoyong [4] et al. proposed that since 2010, artificial intelligence has become a strategic high 
+		ground for global competition, and the modernization of education in major countries has entered a new stage. 
+			[REF] Hu Xiaoyong, Lin Zirou, Liu Xiaohong Integrating Artificial Intelligence into Education:
+			Global Trends and China's Path [J/OL]. Research on Electronic Education, 2024, (12):13-
+			22[2024-12-09].
+			
+		For example, the US government has successively released strategies such as "Artificial Intelligence Education Strategy" 
+		and "Using Artificial Intelligence for Education Design", committed to empowering education development with artificial intelligence
+		technology 
+			[ref] BUNDY A. Preparing for the future of artificial intelligence [EB/OL].(2018-12-12)[2024-
+			05-15]. https://obamawhitehouse.archives.gov/sites/default/files/whitehouse_files/microsites/ostp/NSTC/preparing_for_the_future_of_ai.pdf
+			
+		Countries such as the UK, Japan, and other international organizations have also introduced a series of policy measures to 
+		support the application and integration of artificial intelligence technology in the field of education, and jointly build a
+		good artificial intelligence education ecosystem. [ref] own author
+	
+	1.2 Problem of Research
+		Despite significant progress made by governments and international organizations
+		in promoting the empowerment of artificial intelligence in the field of education, there
+		is still a considerable lack of comprehensive visualization of the current status, hotspots,
+		and development trends in this field.
+		
+2. Conclusão
+	2.1 Pico das pesquisas -> 2022 e 2024
+	2.2 Aumento gradual das pesquisas -> 2015 à 2024
+	2.2 Co-colaboração
+		2.2.1 Ainda é um campo com pouca co-colaboração entre os autores.
+		
+	2.2. Maiores pesquisadores -> China e EUA, sendo a china a maior pesquisadora, porém com número de trabalhos próximos, o que indica alta competitividade.
+	
+	(1) From the perspective of the number of literature publications and author collaborations, the number of related publications steadily increased 
+	from 2015 to 2024, especially from 2022 to 2024, where the number of literature publications showed an explosive growth trend. Although there is a 
+	certain degree of collaborative network
+among authors in this field, this collaboration has not formed extensive and frequent
+connections, and the frequency of collaboration is relatively limited.

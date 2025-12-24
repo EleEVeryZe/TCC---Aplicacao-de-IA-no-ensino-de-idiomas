@@ -1,0 +1,117 @@
+
+O artigo de Tu (2024) investigou qual o impacto do modo de 
+aprendizagem autônoma combinado com o uso de tecnologias, especificamente a aprendizagem de línguas 
+assistida por computador (CALL), na aquisição de vocabulário específico entre estudantes de inglês como língua 
+estrangeira (EFL) no ensino superior. Os autores utilizaram uma metodologia com aplicação de pré e pós-testes 
+ao longo de seis semanas, nas quais os participantes realizaram atividades baseadas na abordagem WSQ (Watch, Summary, Question),
+ além de responderem a um questionário sobre sua autonomia na aprendizagem. Seus principais resultados demonstraram 
+ que essa combinação metodológica contribuiu significativamente para a melhoria na pronúncia, no aumento do vocabulário 
+ temático e na motivação para a aprendizagem autônoma.
+
+Este estudo é relevante para a presente pesquisa porque fornece evidências empíricas do potencial das tecnologias 
+educacionais no fortalecimento da autonomia do aprendizado e na eficácia da aquisição de vocabulário. Especificamente, 
+ele contribui para a fundamentação teórica do uso de ambientes híbridos e tecnologias digitais no ensino de línguas.
+ Além disso, destaca os desafios e benefícios do ensino online e da aprendizagem autônoma, aspectos centrais de investigação 
+ deste trabalho.
+ 
+ 
+ O artigo de Tu (2024) parte da necessidade de melhorar a aquisição de vocabulário por estudantes de inglês como língua estrangeira (EFL - 
+ english as a foreign language learner). O estudo foca em estudantes universitários, onde os alunos apresentam dificuldades em expandir a pronuncia
+ e corrigir qualquer deficiência na pronuncia. O autor identificou que existem lacunas quanto a eficácia de métodos de estudo 
+ autonomo em conjunto com tecnologias digitais. O objetivo do estudo foi investigar se a combinação de técnicas de ensino autonomo em conjunto com técnologias assistida
+ por computador poderia melhorar a pronuncia, aumentar a quantidade de vocabulário retido pelo aluno e se a adoção correta dos métodos trás maior motivação
+ ao aluno, parte essencial de todo o processo. Já com relação ao tipo de estudo, conforme cita o autor, é o Quase-Experimental. 
+Nesse estudo foi aplicado um pre-teste e um pós-teste em uma amostra de 17 
+ estudantes universitários entre 18 e 21 usando. A intervenção durou 6 semanas. Ao final de cada semana o aluno repassava uma planilha onde havia 3 orientações: 
+ um link de video-aula na qual ele deveria assistir, uma coluna onde ele deveria adicionar uma revisão do conteudo aprendido e uma terceira coluna na qual
+ ele adicionaria perguntas de dúvidas que possivelmente foram geradas ao longo de seu estudo. O autor explica que essa estrutura de ensino é chamada de 
+ WSQ(W – Watch (Assistir), S – Summarize (Resumir), Q – Question (Perguntar)). Os resultados do estudo apontaram que houve uma melhora significativa na precisão
+ da pronuncia das palavras e uma maior retenção de volubulário, contribuindo para a motivação dos estudantes. Porém ele também resalva que alguns alunos
+ reportaram que o volume de tarefas dispersas acabou criando algumas confusões e que alguns alunos deixaram de preencher a planilha WSQ por esquecimento. 
+ Este estudo é relevante para a presente pesquisa porque fornece evidências empíricas do potencial das tecnologias educacionais no fortalecimento da 
+  autonomia do aprendizado e na eficácia da aquisição de vocabulário. Especificamente, ele contribui para a fundamentação
+teórica do uso de ambientes híbridos e tecnologias digitais no ensino de línguas.
+ 
+
+
+O artigo de Tu (2024) parte da necessidade de aprimorar a aquisição de vocabulário por estudantes de inglês como língua estrangeira
+ (EFL – English as a Foreign Language). O estudo foca em estudantes universitários, que frequentemente enfrentam dificuldades tanto
+ na expansão quanto na correção da pronúncia. O autor identificou lacunas na eficácia de métodos de estudo autônomo quando combinados
+ com tecnologias digitais. O objetivo do estudo foi investigar se a combinação de técnicas de ensino autônomo com tecnologias assistidas por computador 
+ poderia melhorar a pronúncia, aumentar a retenção de vocabulário e, ainda, promover maior motivação — considerada pelo autor uma parte 
+ essencial do processo de aprendizagem. Quanto ao delineamento metodológico, trata-se de um estudo quase-experimental. Foram aplicados 
+ um pré-teste e um pós-teste a uma amostra de 17 estudantes universitários, com idades entre 18 e 21 anos. A intervenção teve duração de 
+ seis semanas. Ao final de cada semana, os alunos preenchiam uma planilha com três seções: (1) um link para uma videoaula que deveriam assistir, 
+ (2) uma coluna para o resumo do conteúdo aprendido e (3) uma coluna para registrar dúvidas ou perguntas geradas ao longo do estudo. 
+ Essa estrutura é baseada na metodologia WSQ (Watch – Assistir, Summarize – Resumir, Question – Perguntar), conforme explicado pelo autor. Os resultados 
+ indicaram uma melhora significativa na precisão da pronúncia e uma maior retenção de vocabulário, o que contribuiu para o aumento da motivação 
+ dos estudantes. No entanto, o autor também observa que alguns alunos relataram confusão devido ao volume de tarefas dispersas, e que houve casos
+ em que a planilha WSQ não foi preenchida por esquecimento. Este estudo é relevante para a presente pesquisa por fornecer evidências 
+ empíricas do potencial das tecnologias educacionais no fortalecimento da autonomia do aprendizado e na eficácia da aquisição de vocabulário. 
+ Especificamente, contribui para a fundamentação teórica do uso de ambientes híbridos e tecnologias digitais no ensino de línguas.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Já o artigo From CALL to MALL: Research on the Construction
+of Foreign Language Teaching Based on Internet and
+5G de \cite{fromCallToMall} investigou a evolução do ensino de línguas estrangeiras (Foreign Language Teaching – FLT) no contexto chinês, com foco na transição do ensino assistido por computador (CALL) para o ensino assistido por dispositivos móveis (MALL), impulsionado pelo desenvolvimento da Internet e das redes 5G. O objetivo principal foi explorar essa tendência e ilustrar a implementação do MALL no ensino de línguas, utilizando como exemplo a plataforma Unipus Smart Teaching Cloud. Para isso, os autores adotaram uma abordagem qualitativa, baseada na análise de literatura e em entrevistas com professores e alunos, cujos feedbacks foram utilizados para identificar percepções e práticas relacionadas ao uso dessas tecnologias.
+
+Seus principais resultados demonstraram que o ensino de línguas na China passou por uma transformação significativa: do modelo tradicional baseado na tradução gramatical em sala de aula, para modelos híbridos mais flexíveis e centrados no aluno, como o blended learning e as salas de aula invertidas (flipped classrooms). A pesquisa também evidenciou uma mudança de paradigma no uso das tecnologias, da abordagem behaviorista (CAI) para uma abordagem mais cognitivista (CAL), além de destacar a crescente importância da aprendizagem autônoma e personalizada por meio de tecnologias móveis.
+
+Este estudo é relevante para a presente pesquisa porque fornece uma análise detalhada das tendências contemporâneas em ensino de línguas mediado por tecnologia, especialmente no uso de IA e dispositivos móveis – foco central deste trabalho. Especificamente, ele contribui para a compreensão dos modelos pedagógicos emergentes, como o blended learning e o flipped classroom, além de oferecer exemplos concretos de implementação tecnológica em contextos reais. Além disso, embora o artigo trate do contexto chinês, suas abordagens e categorização de ferramentas educacionais podem ser comparadas e adaptadas ao contexto brasileiro, enriquecendo o processo de mapeamento proposto nesta pesquisa.
+
+Já o artigo 'Artificial Intelligence in Foreign Language Learning and Teaching:
+A CALL for Intelligent Practice' de \cite{SchmidtDeutschland} investigou os potenciais e desafios do desenvolvimento de softwares de aprendizagem de línguas estrangeiras baseados em inteligência artificial (IA), com foco na criação de ambientes adaptativos, personalizados e, em certos aspectos, inteligentes para uso em sala de aula. Os autores utilizaram uma abordagem teórica e exploratória, reunindo conceitos centrais da IA como Processamento de Linguagem Natural (NLP), Machine Learning (ML) e Deep Learning (DL), além de analisarem projetos atuais de pesquisa e desenvolvimento na área. Também foram discutidos exemplos práticos de ferramentas com foco tanto no aluno (learner-facing) quanto no professor (teacher-facing), além de aplicativos amplamente utilizados, como Grammarly, DeepL e plataformas de chatbot como Mondly e Duolingo.
+
+Seus principais resultados demonstraram que ferramentas com suporte de IA oferecem grandes possibilidades de personalização do ensino, maior autonomia ao aluno e redução da carga de trabalho do professor. No entanto, também apontam limitações, como a dependência excessiva de tradutores automáticos, desafios relacionados à privacidade de dados (como os cuidados exigidos pela GDPR — e, no caso brasileiro, a LGPD), além de questões culturais e contextuais que ainda escapam à capacidade de processamento de muitas dessas ferramentas.
+
+Este estudo é relevante para a presente pesquisa porque fornece um panorama atualizado das possibilidades tecnológicas baseadas em IA voltadas ao ensino de línguas estrangeiras, tema central deste trabalho. Especificamente, ele contribui para a categorização de ferramentas de acordo com sua função (apoio ao aluno, ao professor ou uso de IA), além de apresentar critérios importantes de avaliação crítica, como eficácia pedagógica, risco de dependência, limitações culturais e questões éticas. Essas contribuições podem ser incorporadas diretamente na análise das ferramentas disponíveis no mercado brasileiro, enriquecendo a discussão sobre sua adequação e aplicabilidade em contextos educacionais formais e informais.
+
+\section{\esp Metodologia}
+
+Esta pesquisa classifica-se como um estudo aplicado, pois visa gerar conhecimento útil para a solução de problemas práticos no campo da educação, especialmente no ensino de línguas estrangeiras com uso de tecnologias baseadas em inteligência artificial \cite{gil1989metodos}. Quanto aos objetivos, trata-se de uma pesquisa exploratória, conforme explica \cite{gil1989metodos}, pois busca oferecer uma compreensão mais aprofundada de um fenômeno ainda pouco sistematizado: o panorama atual das ferramentas educacionais com suporte de IA disponíveis no mercado brasileiro.
+
+Em relação à abordagem, o estudo é qualitativo, uma vez que não se pretende mensurar estatisticamente os dados coletados, mas sim interpretá-los, categorizá-los e analisá-los de forma descritiva e crítica. O tipo de procedimento adotado é o estudo documental, complementado por uma análise de conteúdo, realizada pela ferramentas de organização e sistematização de dados Pico.
+
+Os métodos e técnicas escolhidos estão alinhados aos objetivos propostos e são viáveis dentro do prazo estipulado para a realização do Trabalho de Conclusão de Curso. A seguir, descrevem-se as etapas do estudo de forma clara e detalhada:
+
+\subsection{Etapas da Pesquisa}
+
+\subsubsection*{Etapa 1: Levantamento bibliográfico e teórico}
+
+A estratégia da pesquisa foi delineada com base no modelo PICO (Population, Intervention, Comparison, Outcomes) \cite{Kitchenham}, com o objetivo de guiar a definição dos critérios de busca e seleção 
+de estudos. Como a investigação tem caráter exploratório, o componente de comparação (C) foi considerado não aplicável.
+
+\subsubsection*{Etapa 2: Definição dos critérios de inclusão/exclusão de ferramentas}
+\begin{itemize}
+    \item Ferramentas devem estar disponíveis no Brasil, ser voltadas ao ensino de línguas estrangeiras e utilizar IA ou dispositivos móveis.
+\end{itemize}
+
+\subsubsection*{Etapa 3: Mapeamento e categorização das ferramentas}
+\begin{itemize}
+    \item Levantamento de aplicativos como Duolingo, Babbel, ELSA Speak, Mondly, entre outros.
+    \item Classificação usando categorias: 
+    \begin{itemize}
+        \item[a)] Apoio ao professor;
+        \item[b)] Apoio ao aluno;
+        \item[c)] Uso de inteligência artificial.
+    \end{itemize}
+\end{itemize}
+
+\subsubsection*{Etapa 4: Análise crítica das ferramentas}
+\begin{itemize}
+    \item Avaliação qualitativa com base em usabilidade, acessibilidade, personalização, aspectos pedagógicos e ética digital (LGPD).
+\end{itemize}
+
+\subsubsection*{Etapa 5: Sistematização dos dados e redação dos resultados}
+\begin{itemize}
+    \item Elaboração de quadros/tabelas com categorização.
+    \item Redação e discussão dos resultados com base nos objetivos do estudo.
+\end{itemize}
+

@@ -1,0 +1,30 @@
+1. Introdução
+	1.1 Pesquisa Quantitativa
+		A análise quantitativa mostrou que a grande maioria dos respondentes usou tecnologias digitais para
+		dar aula no formato remoto tanto de forma síncrona quanto assíncrona. Os dados sugerem que nem todos os
+		professores se sentem preparados para trabalhar nessa modalidade, revelando falta de apoio, capacitação ou
+		formação por parte de instituições no sentido de viabilizar o ensino no formato remoto
+		
+	1.2 Pesquisa Qualitativa
+		A análise qualitativa sugeriu que os professores têm uma postura negativa em relação ao ensino remoto emergencial em
+		virtude da falta de preparo para essa modalidade. De maneira geral os resultados do estudo sugerem que a emergência da situação
+		causou um impacto negativo nos professores em relação ao uso de tecnologias digitais no ensino remoto
+		emergencial devido ao despreparo e falta de apoio institucional. 
+		
+		
+
+
+
+
+
+
+@article{article,
+author = {Có, Elisa and Amorim, Gabriel and Finardi, Kyria},
+year = {2021},
+month = {01},
+pages = {112},
+title = {ENSINO DE LÍNGUAS EM TEMPOS DE PANDEMIA: EXPERIÊNCIAS COM TECNOLOGIAS EM AMBIENTES VIRTUAIS},
+volume = {4},
+journal = {Revista Docência e Cibercultura},
+doi = {10.12957/redoc.2020.53173}
+}

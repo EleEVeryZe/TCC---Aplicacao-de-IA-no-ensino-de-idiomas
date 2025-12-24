@@ -1,0 +1,29 @@
+3.1 Etapas da Pesquisa
+Etapa 1: Levantamento bibliográfico e teórico
+
+A estratégia da pesquisa foi delineada com base no modelo PICO (Population, Intervention, Comparison, Outcomes) \cite{Kitchenham}, com o objetivo de guiar a definição dos critérios de busca e seleção 
+de estudos. Como a investigação tem caráter exploratório, o componente de comparação (C) foi considerado não aplicável.
+
+
+Será feito uma revisão de literatura sobre ensino de línguas mediado por tecnologia (CALL, MALL e TELL), aprendizagem adaptativa e IA na educação utilização as bases ACM, IEEE e SOL SBC.
+
+Etapa 2: Definição dos critérios de inclusão/exclusão dos trabalhos
+
+Ferramentas devem estar disponíveis no Brasil, ser voltadas ao ensino de línguas estrangeiras e utilizar IA ou dispositivos móveis.
+
+Etapa 3: Mapeamento e categorização das ferramentas
+• Levantamento de aplicativos como Duolingo, Babbel, ELSA Speak, Mondly, entre outros.
+• Classificação usando categorias:
+a) Apoio ao professor;
+b) Apoio ao aluno;
+
+c) Uso de inteligência artificial.
+Aplicação de Inteligência Artificial no Ensino de Idiomas: Revisão Sistemática De Literatura
+
+Etapa 4: Análise crítica das ferramentas
+• Avaliação qualitativa com base em usabilidade, acessibilidade, personalização, aspectos
+pedagógicos e ética digital (LGPD).
+
+Etapa 5: Sistematização dos dados e redação dos resultados
+• Elaboração de quadros/tabelas com categorização.
+• Redação e discussão dos resultados com base nos objetivos do estudo

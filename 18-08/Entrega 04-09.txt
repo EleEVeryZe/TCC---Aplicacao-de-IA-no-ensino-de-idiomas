@@ -1,0 +1,26 @@
+Call e Mall
+	
+	Conforme aponta \citeonline, o termo ensino de idiomas assistido por computação (Computer-assisted language learning (CALL)) pode ser definido como a área de investigação e pesquisa que busca entender o papel da computação no processo de aprendizagem de uma outra lingua. É considerado,
+	segundo \citeonline, tema central na área de linguistica aplicada. Como decorrencia dos avanços do 5G e a popularidade de dispositivos móveis como celulares e \textit{tablets} foi surgindo o ensino de idiomas assistido por dispositivos moveis ou MALL, sigla em inglês para Mobile-Assisted Language Learning.
+	Este último conforme aponta \citeonline viabiliza circunstancias de aprendizado que podem ocorrer sem a restrição de horários ou de locais de ensino, uma vez que o alcance do aprendizado está a distancia de um click ou toque e que é possível se conectar em qualquer lugar e em qualquer horário desejado
+	pelo estudante.
+	
+	Na china existe uma pletora de opções de app de ensino de inglês como lingua estrangeira. \citeonline aponta dois, Youdao Dictionary app e BaiCiZhan. O primeiro sendo um tradutor de inglês para o chines e o segundo um facilitador de memorização de vocabulário. Já no ocidente, \citeonline{deut} 
+	aponta alguns outros, como o Duolingo, Menrise e Babbel, ambos trazendo interface multimídia para que os usuários possam aprender com áudio, vídeo e imagens e com soluções modernas em IA com a integração de \textit{ChatBots} que simulam um ambiente de conversação, tiram dúvidas e apontam erros, 
+	tudo automatizado por IA.
+	
+	Antes de definir as classificações do CALL, é preciso que seja explicado os termos behaviorismo e cognitivismo dentro da linguística aplicada. O primeiro foca na observação do comportamento, por exemplo, o estudante repete uma determinada frase (estimulo) e recebe uma avaliação da pronuncia ou uma nota (resposta). 
+	O ensino é visto como um resultado direto de um estimulo externo. Já o segundo, cognitivismo, se preocupa com o processo mental do aluno no aprendizado. O importante não é o estimulo e a resposta, mas como o cerebro processa, guarda e usa a informação. A tecnologia aqui é crucial pois 
+	possibilita que o aluno interaja de maneira ativa com o material, criando por ele próprio conexões e chegando a seu próprio entendimento, conforme aponta o estudo de \citeonline.
+	
+	As classificações que foram sendo empregadas a tudo que se caracterizava por ensino assistido por tecnologia foram sendo dadas a partir da década de 60, onde é considerado o estágio comportamental. Nesse estágio o foco era o treino da língua com exercícios e a resposta do aluno a esses exercícios.
+	Depois houve o estágio de comunicação entre as décadas de 70 e 80 na qual a enfase era dada nas expressões da lingua e seu uso. Após entre as décadas de 80 e 90 o estágio integrado, que simulava contexto real da lingua e a integração das habilidades de leitura, escrita, fala e audição. No entando,
+	\citeonline{BAX200313} propem que o desenvolvimento do CALL deveria ser categorizado com base na maneira como a tecnologia é empregada e não por período cronológico. \citeonline{BAX200313} sustenta que o desenvolvimento do CALL poderia ser categorizado em três maneiras: CALL restritiva, na qual faz uso 
+	de perguntas, ou seja, aquelas onde não é levada em consideração a analise do aluno e as possiveis respostas são dadas. Call aberta, na qual se utiliza de diversas ferramentas de tecnologia como jogos e simuladores. E o último, CALL integrado, no qual integra a tecnologia como um componente regular de instruções.
+	
+	Já na China, \citeonline{malltocall} sustenta que houve três fases de desenvolvimento. A primeira fase foi a Educação Audiovisual (AVE), que se baseava em tecnologias como projetores, rádios e gravadores para complementar o ensino tradicional em sala de aula. 
+	Era uma entrega de conteúdo direta e unidirecional. Em seguida, veio a fase do Computer Assisted Foreign Language Learning (CAFLL) ou em tradução livre Aprendizado de Línguas Estrangeiras Assistido por Computador. Esta marcou uma mudança significativa de filosofia. O foco mudou da "instrução" (o que o professor dá) para o "aprendizado" (o que o aluno faz). 
+	Essa mudança reflete o abandono do behaviorismo, que via o aprendizado como uma resposta a estímulos externos, em direção ao cognitivismo. A abordagem cognitiva vê o aprendizado como um processo interno, onde o cérebro constrói ativamente o conhecimento, conforme explicado no ínicio.
+	Nesta fase, a tecnologia era usada para facilitar esse processo cognitivo interno. Finalmente, a fase mais recente é a da Integração de TI e Educação de Língua Estrangeira (ITILE).
+	Esta é uma fase mais abrangente em que a tecnologia da informação é totalmente integrada a todo o processo de ensino e aprendizado, não apenas como uma ferramenta suplementar. Ela reflete uma conexão mais profunda entre a tecnologia e os objetivos educacionais do aprendizado de línguas estrangeiras.
+	

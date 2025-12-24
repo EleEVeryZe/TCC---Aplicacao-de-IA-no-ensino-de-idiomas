@@ -1,0 +1,96 @@
+1) Problema de pesquisa
+
+1) Can autonomous learning mode combined with computer-assisted language learning improve the accuracy of pronouncing topic-specific vocabulary words? 
+2) Can autonomous learning mode combined with computer-assisted language learning increase the amount of topic-specific vocabulary words? 
+3) Can the self-study model combined with computer-assisted language learning improve the motivation of autonomous learning?
+
+
+2) Objetivo geral e específico
+
+	* Investigate the impact of autonomous learning mode combined with computer-assisted language learning on vocabulary 
+	acquisition among English as a Foreign Language (EFL) learners at the tertiary level. 
+
+	* provide valuable insights for educators in
+	optimizing language learning outcomes in today's technologically advanced educational environments.
+
+3) Os conceitos tratados na fundamentação teórica.
+
+
+1. Theorical Background
+	1.1. Scenario
+	The integration of technology in education has brought about significant advancements, 
+	particularly for digitally native learners familiar with computer interfaces and mobile devices. 
+	
+	Educators face the challenge of effectively harnessing technology tools in instructional settings to achieve optimal learning
+	outcomes, given the rapidly evolving landscape of technology-mediated education.
+	
+	1.2. computer-assisted language learning (CALL)
+		1.2.1 Warschauer, M., & Healey, D - Classification
+			CALL's development can be classified into three stages: the behavioristic stage from 1960-1970, which emphasized
+			language training; the communicative stage from 1970-1980, which emphasized language expression and use; and
+			the integrative stage from 1980-1990, which simulated real language contexts and integrated the learning of
+			listening, speaking, reading, and writing skills [7].
+		
+		1.2.2. Bax - Classification
+			Bax proposed that technology-assisted instruction's development should be categorized based on the
+			way technology is applied, rather than by chronological periods [2].  Bax, S. 2003. CALL — past, present and future. System, 31, 13–28.
+			
+			1.2.2.1 Modes
+				1.2.2.1.1 restricted CALL, which employs closed-ended questions in testing and practice exercises
+				1.2.2.1.2 open CALL, which utilizes diverse technological tools such as games and simulation exercises
+				1.2.2.1.3 integrated CALL, which integrates technology as a regular component of instruction.
+	1.3 Autonomous Learning
+		1.3.1 Betts [5] view
+			in his book, Autonomous Learner Model for the Gifted and Talented, emphasizes the importance of self-esteem, 
+			social skills, student interests, and broad-based content topics 
+				
+			1.3.1.1 Five main dimensions
+				1. Orientation
+				2. Individual development
+				3. Enrichment activities 
+				4. Seminar
+				5. In-depth study. 
+			
+			1.3.1.2 Garrison Plus 3 dimensions
+				1. Importance of resource use
+				2. learning strategies
+				3. motivation to learn
+			
+	1.4 Online learning  
+		1.4.1 Good side		
+		Online learning provides learners with flexible learning environments in terms of time and space, which can be
+		advantageous for autonomous learners. 
+		
+		1.4.1 Bad side
+		However, self-monitoring in online autonomous learning could prove to be
+		a challenging task for learners, as they have more responsibility to monitor their own learning progress. In addition,
+		the evaluation of learning outcomes in online learning depends on the timely provision of feedback from teachers
+		and the accuracy and effectiveness of peer feedback. 
+
+		Song and Hill highlighted that the abundance of internet resources could pose
+		a challenge to learners as they may encounter difficulties in judging the reliability and accuracy of online
+		information sources. 
+
+2. Method
+	2.1 Research Design
+		1.  initial week, all participants underwent a pre-test that assessed their pronunciation and definitions of the target words.
+		2. 	Over the subsequent six-week period, prior to each class session, participants were instructed to watch multimedia videos
+			on specific topics, engage in small group discussions, and complete Watch-Summary-Question (WSQ) worksheets
+		3. 	following the six-week intervention, a post-test was administered to evaluate the participants' learning outcomes
+	2.2 Instruments
+		2.2.1 WSQ worksheets (The WSQ (Watch, Summary, Question) method was employed by Kirch [10])
+			The fundamental concept of the WSQ approach involves assigning video materials as homework, followed by submitting a
+			written summary that includes a question derived from the material. 
+	
+			The participants were required to complete and return the WSQ worksheets before each class session and
+			were also instructed to record the time they spent on WSQ-based learning activities.
+			
+			These worksheets were assigned to the participants on a weekly basis, prior to class, as supplementary materials.
+	2.3 Autonomous learning survey
+		Personal information of the participant and autonomous learning status, assessed through a 5-point Likert scale ranging from "Never" to
+		"Always"
+
+
+* Flipped classrooms
+* Autonomous learning
+* WSQ (watch - summary - question)

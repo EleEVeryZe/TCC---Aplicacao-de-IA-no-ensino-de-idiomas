@@ -1,0 +1,161 @@
+Boa escolha 🙌 — o **SPIDER** é muito usado em *scoping reviews* e revisões qualitativas, e se encaixa muito bem no seu tema (IA + educação + contextos formais/não formais).
+
+Aqui vai um guia de leituras de **livros, artigos e materiais metodológicos** que vão te ajudar a aplicar o SPIDER corretamente:
+
+---
+
+## 📚 **Fontes principais sobre o SPIDER**
+
+1. **Cooke, A., Smith, D., & Booth, A. (2012).**
+   *Beyond PICO: the SPIDER tool for qualitative evidence synthesis.*
+   Qualitative Health Research, 22(10), 1435–1443.
+   👉 Esse é o artigo fundador do SPIDER, onde o modelo é explicado em detalhe.
+   \[Se quiser, posso te ajudar a encontrar a versão em PDF.]
+
+2. **Booth, A., Sutton, A., & Papaioannou, D. (2016).**
+   *Systematic Approaches to a Successful Literature Review* (2ª ed.). Sage.
+   👉 Livro prático que explica diferentes métodos de revisão, incluindo PICO, PICo e SPIDER.
+
+3. **Gough, D., Oliver, S., & Thomas, J. (2017).**
+   *An Introduction to Systematic Reviews.* Sage.
+   👉 Um guia geral sobre revisões sistemáticas, com seções sobre revisões qualitativas e scoping reviews (onde o SPIDER se encaixa).
+
+---
+
+## 📘 **Fontes sobre Revisão Sistemática em Educação**
+
+Como seu foco é **IA e ensino**, vale pegar referências que aplicam revisões em **educação**:
+
+4. **Grant, M. J., & Booth, A. (2009).**
+   *A typology of reviews: An analysis of 14 review types and associated methodologies.*
+   Health Information & Libraries Journal, 26(2), 91–108.
+   👉 Explica a diferença entre revisão sistemática, scoping review, integrativa, etc. Muito útil para escolher a linha metodológica.
+
+5. **Xiao, Y., & Watson, M. (2019).**
+   *Guidance on Conducting a Systematic Literature Review.*
+   Journal of Planning Education and Research, 39(1), 93–112.
+   👉 Guia passo a passo, mais técnico, sobre condução de RSLs.
+
+6. **Kitchenham, B., & Charters, S. (2007).**
+   *Guidelines for performing Systematic Literature Reviews in Software Engineering.*
+   👉 Embora seja de engenharia, é um clássico em metodologia de RSL, e pode ajudar se você quiser dar mais rigor à coleta e análise.
+
+---
+
+## 📖 **Fontes sobre IA na Educação** (para alinhar com o tema)
+
+7. **Holmes, W., Bialik, M., & Fadel, C. (2019).**
+   *Artificial Intelligence in Education: Promises and Implications for Teaching and Learning.* Center for Curriculum Redesign.
+   👉 Um dos livros mais citados sobre IA e ensino. Faz um panorama crítico.
+
+8. **Luckin, R. et al. (2016).**
+   *Intelligence Unleashed: An Argument for AI in Education.* Pearson.
+   👉 Documento estratégico sobre o papel da IA na educação, ótimo para contextualizar políticas globais.
+
+9. **Zawacki-Richter, O. et al. (2019).**
+   *Systematic review of research on artificial intelligence applications in higher education – Where are the educators?*
+   International Journal of Educational Technology in Higher Education, 16(1).
+   👉 Um exemplo de revisão sistemática **já aplicada ao seu tema**. Excelente modelo.
+
+---
+
+## ✨ Caminho sugerido
+
+1. Leia **Cooke et al. (2012)** para entender o SPIDER.
+2. Depois, consulte **Booth et al. (2016)** ou **Gough et al. (2017)** para ter uma visão prática de revisões.
+3. Inspire-se no modelo de **Zawacki-Richter et al. (2019)** para aplicar o SPIDER ao seu tema de IA + educação.
+4. Use **Holmes (2019)** e **Luckin (2016)** para embasar teoricamente sua introdução.
+
+---
+
+Show 👌, vamos montar um **passo a passo aplicado ao seu tema** (IA + Educação) usando o **SPIDER**.
+
+---
+
+# 🔹 Como aplicar o SPIDER ao seu tema
+
+## 1. **S – Sample (Amostra/População)**
+
+👉 Quem ou o quê será foco da revisão?
+No seu caso:
+
+* **Estudantes** (educação básica, superior, idiomas)
+* **Professores** (mediadores do uso da IA)
+* **Ambientes educacionais** (escolas, universidades, plataformas online, contextos formais e não formais)
+
+✍️ Exemplo: *Estudantes e professores envolvidos em processos de ensino-aprendizagem mediados por IA.*
+
+---
+
+## 2. **PI – Phenomenon of Interest (Fenômeno de Interesse)**
+
+👉 O que você quer investigar?
+No seu tema:
+
+* Uso de **Inteligência Artificial** aplicada ao ensino
+* **Ferramentas baseadas em IA** (chatbots, tutores inteligentes, apps de idiomas, personalização via algoritmos)
+* **Integração formal e não formal** (sala de aula + aprendizado em apps no cotidiano)
+
+✍️ Exemplo: *O uso da inteligência artificial como ferramenta de apoio ao ensino formal e não formal, especialmente em idiomas.*
+
+---
+
+## 3. **D – Design (Desenho dos Estudos)**
+
+👉 Que tipo de estudos você vai incluir?
+
+* Estudos qualitativos (relatos de experiência, estudos de caso, entrevistas, análise documental)
+* Estudos mistos (quando combinam dados qualitativos e quantitativos)
+* Revisões anteriores sobre IA e educação
+
+✍️ Exemplo: *Estudos qualitativos e de métodos mistos que analisem percepções, experiências ou políticas relacionadas à IA na educação.*
+
+---
+
+## 4. **E – Evaluation (Avaliação/Resultados)**
+
+👉 Quais aspectos ou resultados você quer mapear?
+
+* **Benefícios**: personalização, engajamento, autonomia do aluno
+* **Desafios**: excesso de recursos, confiabilidade, dependência tecnológica
+* **Impactos sociais/pedagógicos**: inclusão digital, políticas públicas, desigualdades educacionais
+
+✍️ Exemplo: *Benefícios, desafios e implicações do uso da IA na aprendizagem e no ensino.*
+
+---
+
+## 5. **R – Research Type (Tipo de Pesquisa)**
+
+👉 Que tipo de produção científica será incluída?
+
+* Qualitativa (entrevistas, análises teóricas, estudos de caso)
+* Quantitativa (quando apoiar discussões qualitativas)
+* Mista (muito comum em IA + Educação)
+
+✍️ Exemplo: *Pesquisas qualitativas, quantitativas e de métodos mistos publicadas em periódicos científicos desde 2010.*
+
+---
+
+# 🔹 Pergunta final de pesquisa (modelo SPIDER)
+
+👉 *Quais benefícios, desafios e implicações a literatura científica descreve sobre o uso da inteligência artificial na educação formal e não formal, especialmente no ensino de idiomas, desde 2010?*
+
+---
+
+# 🔹 Passos práticos a seguir
+
+1. **Definir bases de dados**: Scopus, Web of Science, ERIC, Google Scholar.
+2. **Criar strings de busca** (ex.: *"Artificial Intelligence" AND Education AND Language learning*).
+3. **Estabelecer critérios de inclusão/exclusão**:
+
+   * Ano ≥ 2010
+   * Artigos revisados por pares
+   * Idiomas: inglês e português
+   * Excluir artigos puramente técnicos (ex.: algoritmos sem aplicação educacional)
+4. **Fazer a triagem** (PRISMA pode te ajudar a organizar).
+5. **Extrair dados** (benefícios, desafios, contextos).
+6. **Sintetizar resultados** em categorias temáticas.
+
+---
+
+👉 Quer que eu monte um **exemplo de quadro de critérios de inclusão/exclusão e estratégia de busca** já pronto no estilo que você usaria numa revisão sistemática?

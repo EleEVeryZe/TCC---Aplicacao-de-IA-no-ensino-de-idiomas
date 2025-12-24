@@ -1,0 +1,75 @@
+* Alterar nome do título do TCC
+* Remover resumo do template
+
+Objetivo geral?
+* Como será feito -> será por meio de um experimento.
+* especificar o ingles como lingua que será feita
+* tornar palavras em ingles em itálico
+* Corrigit essa parte: o ó está minusculo: o final deste estudo, espera-se apresentar uma ferramenta testada por meio de uma metodologia de análise quase-experimental, com aplicação de pré e pós-teste
+* Alterar aqui para: de acordo com Li (2022) ... Pesquisadores defendem que a computação deve ser compreendida como uma ferramenta pedagógica tão essencial e integrada ao ambiente escolar quanto os livros e os cadernos
+(LI, 2022). 
+* Altere essa parte para usar as palavras do autor referenciado. 
+	Essa integração permite que os estudantes se desenvolvam de maneira mais
+	ampla, beneficiando-se nos aspectos social, pessoal, intelectual, emocional e físico (VERSUTI
+	et al., 2020).
+
+* Retirar o parenteses errado. 
+	Conforme aponta (HUANG, 2025), desde 2010 a
+	IA vem se consolidando como um campo estratégico de competição global, impulsionando a
+	modernização dos sistemas educacionais das grandes potências a novos patamares
+
+* Definir no final a analise da usabilidade
+* Não estou falando de evolução histórica e sim de contexto. Alterar a introdução da fundamentação teórica.
+* Melhorar o título dos textos.
+* Fazer um apanhado geral no final de cada tópico. colocar no final O que eu concluo disso? em sintaxe..., de acordo com os autores.... Colocar a minha voz 
+fazendo um resumo do texto.
+
+* No final do call -> descrever sobre o experimento, o que ele vai avaliar e como ele se relaciona com os temas. Descrever se a app vai ser mall ou call
+* Na metodologia, deve ser explicado o que foi feito de alteração
+
+* Explicar sobre blended learning na fundamentação para dar base a essa parte: Especificamente, contribui para a fundamentação teórica
+do uso de ambientes híbridos e tecnologias digitais no ensino de línguas
+
+* Conceituar os termos na fundamentação teorica: blended learning e o flipped classroom
+* Sob o ponto de vista da naturza, dos objetivo
+	* mista é só a abordagem da analise. (quantiqualitativo que é a mista)
+	
+	
+	
+	
+	
+	
+	
+	
+	Aqui vão algumas referências de **artigos e livros** que tratam de A/B Testing / experimentos controlados, para você aprofundar:
+
+---
+
+## 📄 Artigos
+
+1. *Controlled experiments on the web: survey and practical guide* — Ron Kohavi et al. — trata das práticas e desafios de se fazer experimentos online, como A/B tests. ([SpringerLink][1])
+
+2. *Experimentation growth: Evolving trustworthy A/B testing capabilities in online software companies* — Aleksander Fabijan et al. — estuda como empresas grandes escalam experiências controladas (A/B tests) e desenvolvem culturas de experimentação. ([Wiley Online Library][2])
+
+3. *A/B testing: A systematic literature review* — Federico Quin, Danny Weyns, Matthias Galster, Camila Costa Silva — revisão sistemática que analisa muitos estudos primários, categorizando tipos de teste, usos, métricas etc. ([arXiv][3])
+
+4. *Experimentation and Start‑up Performance: Evidence from A/B Testing* — Rembrand Koning, Sharique Hasan, Aaron Chatterji — examina como o uso de A/B testing impacta o desempenho de startups. ([INFORMS PubsOnline][4])
+
+---
+
+## 📚 Livros
+
+1. *A/B Testing: The Most Powerful Way to Turn Clicks Into Customers* — Dan Siroker & Pete Koomen — livro prático para quem quer entender e aplicar A/B tests em marketing / produtos digitais. ([Amazon][5])
+
+2. *Designing with Data: Improving the User Experience with A/B Testing* — Rochelle King, Elizabeth F. Churchill & Caitlin Tan — mais orientação de UX + prática de testes para melhorar experiência de uso. ([Amazon][6])
+
+---
+
+Se quiser, posso te mandar uns PDFs ou versões em português dessas referências, ou sugerir referências focadas em uma área específica (educação, saúde, produto digital etc.). Você prefere assim?
+
+[1]: https://link.springer.com/article/10.1007/s10618-008-0114-1?utm_source=chatgpt.com "Controlled experiments on the web: survey and practical guide | Data Mining and Knowledge Discovery"
+[2]: https://onlinelibrary.wiley.com/doi/10.1002/smr.2113?utm_source=chatgpt.com "Experimentation growth: Evolving trustworthy A/B testing capabilities in online software companies - Fabijan - 2018 - Journal of Software: Evolution and Process - Wiley Online Library"
+[3]: https://arxiv.org/abs/2308.04929?utm_source=chatgpt.com "[2308.04929] A/B Testing: A Systematic Literature Review"
+[4]: https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2021.4209?utm_source=chatgpt.com "Experimentation and Start-up Performance: Evidence from A/B Testing | Management Science"
+[5]: https://www.amazon.com/Testing-Most-Powerful-Clicks-Customers/dp/1118792416?utm_source=chatgpt.com "A / B Testing: The Most Powerful Way to Turn Clicks Into Customers: Siroker, Dan, Koomen, Pete: 9781118792414: Amazon.com: Books"
+[6]: https://www.amazon.com/Designing-Data-Improving-Experience-Testing/dp/1449334830?utm_source=chatgpt.com "Designing with Data: Improving the User Experience with A/B Testing: King, Rochelle, Churchill, Elizabeth F, Tan, Caitlin: 9781449334833: Amazon.com: Books"

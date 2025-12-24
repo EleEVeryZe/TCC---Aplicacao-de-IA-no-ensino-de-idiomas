@@ -1,0 +1,24 @@
+1. Evidence-based paradigm in software engineering. 
+	. The goal of evidence-based software engineering (EBSE) is summarised by Kitchenham
+	et al., as being: ‘‘to provide the means by which current
+	best evidence from research can be integrated with practical experience and human values in the decision making
+	process regar.
+	
+	-> It’s similar to evidence-based medicine, where doctors combine research, clinical expertise, and patient values when deciding on treatments.
+
+	1.1 Steps
+		A) Turn the need into a question
+		Instead of a vague curiosity (e.g., “Which testing method is good?”), frame it as a precise, answerable question (e.g., “Does test-driven development reduce defect rates compared to traditional testing?”).
+		
+		B) Find the best evidence
+			Search for the strongest available research (systematic reviews, meta-analyses, controlled studies, etc.) that could answer the question.
+		
+		C)Critically appraise the evidence
+			* Check the validity (Is the study trustworthy and unbiased?).
+			* Check the impact (How big is the effect? Is it meaningful?).
+			* Check the applicability (Is it relevant to my context, project, or team?).
+		
+		D)Integrate evidence with expertise and values
+			* Combine what the research says with:
+				* Software engineering expertise (your experience and skills).
+			* Stakeholders’ needs and circumstances (e.g., project deadlines, budget, company culture).
